@@ -1,0 +1,15 @@
+create libxil.a
+addlib /home/tsering/Project/Temp/SC-3FC60_ov7725_hdmi/prj/vitis/system_wrapper/zynq_fsbl/zynq_fsbl_bsp/libsrc/build_configs/gen_bsp/libsrc/xadcps/src/libxadcps.a
+addlib /home/tsering/Project/Temp/SC-3FC60_ov7725_hdmi/prj/vitis/system_wrapper/zynq_fsbl/zynq_fsbl_bsp/libsrc/build_configs/gen_bsp/libsrc/vtc/src/libvtc.a
+addlib /home/tsering/Project/Temp/SC-3FC60_ov7725_hdmi/prj/vitis/system_wrapper/zynq_fsbl/zynq_fsbl_bsp/libsrc/build_configs/gen_bsp/libsrc/video_common/src/libvideo_common.a
+addlib /home/tsering/Project/Temp/SC-3FC60_ov7725_hdmi/prj/vitis/system_wrapper/zynq_fsbl/zynq_fsbl_bsp/libsrc/build_configs/gen_bsp/libsrc/uartps/src/libuartps.a
+addlib /home/tsering/Project/Temp/SC-3FC60_ov7725_hdmi/prj/vitis/system_wrapper/zynq_fsbl/zynq_fsbl_bsp/libsrc/build_configs/gen_bsp/libsrc/scuwdt/src/libscuwdt.a
+addlib /home/tsering/Project/Temp/SC-3FC60_ov7725_hdmi/prj/vitis/system_wrapper/zynq_fsbl/zynq_fsbl_bsp/libsrc/build_configs/gen_bsp/libsrc/scutimer/src/libscutimer.a
+addlib /home/tsering/Project/Temp/SC-3FC60_ov7725_hdmi/prj/vitis/system_wrapper/zynq_fsbl/zynq_fsbl_bsp/libsrc/build_configs/gen_bsp/libsrc/scugic/src/libscugic.a
+addlib /home/tsering/Project/Temp/SC-3FC60_ov7725_hdmi/prj/vitis/system_wrapper/zynq_fsbl/zynq_fsbl_bsp/libsrc/build_configs/gen_bsp/libsrc/gpiops/src/libgpiops.a
+addlib /home/tsering/Project/Temp/SC-3FC60_ov7725_hdmi/prj/vitis/system_wrapper/zynq_fsbl/zynq_fsbl_bsp/libsrc/build_configs/gen_bsp/libsrc/dmaps/src/libdmaps.a
+addlib /home/tsering/Project/Temp/SC-3FC60_ov7725_hdmi/prj/vitis/system_wrapper/zynq_fsbl/zynq_fsbl_bsp/libsrc/build_configs/gen_bsp/libsrc/devcfg/src/libdevcfg.a
+addlib /home/tsering/Project/Temp/SC-3FC60_ov7725_hdmi/prj/vitis/system_wrapper/zynq_fsbl/zynq_fsbl_bsp/libsrc/build_configs/gen_bsp/libsrc/coresightps_dcc/src/libcoresightps_dcc.a
+addlib /home/tsering/Project/Temp/SC-3FC60_ov7725_hdmi/prj/vitis/system_wrapper/zynq_fsbl/zynq_fsbl_bsp/libsrc/build_configs/gen_bsp/libsrc/axivdma/src/libaxivdma.a
+save
+end

@@ -1,0 +1,37 @@
+# ===== FPGA SoC =====
+
+# Vivado 生成物（不入库）
+*.xpr.user
+*.jou
+*.log
+*.str
+*.backup*
+.gen/
+.Xil/
+.sim/
+.synth/
+.ip_user_files/
+*.runs/
+*.cache/
+*.lpr
+
+# Vitis 工作区生成物（不入库）
+prj/vitis/**/Debug/
+prj/vitis/**/Release/
+prj/vitis/**/.metadata/
+prj/vitis/**/RemoteSystemsTempFiles/
+
+# 仿真输出
+sim/**/*.vcd
+sim/**/*.fsdb
+sim/**/*.vpd
+sim/**/*.wdb
+
+# 综合临时产物（.bit/.xsa 存入 hardware/，需入库）
+*.dcp
+*.ltx
+*.pb
+
+# 通用
+*.o
+build/
